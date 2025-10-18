@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration base="file:/Users/manuelpimand05/Development/WorkSpaceJava/FacturaPa-DEF/FacturaPa/deployment/">
+
+    <files>
+        <file path="FacturaPa-jar-with-dependencies.jar"
+              launcher="true"
+              size="229000318"
+              checksum="f8714ecc" />
+    </files>
+
+    <launcher path="FacturaPa-jar-with-dependencies.jar"
+              mainClass="application.AppMain" />
+
+</configuration>
